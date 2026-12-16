@@ -17,6 +17,7 @@ cask "metn" do
   depends_on macos: :ventura
 
   app "Metn.app"
+  binary "#{appdir}/Metn.app/Contents/Resources/metn"
 
   zap trash: [
     "~/Library/Application Support/Metn",

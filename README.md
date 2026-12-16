@@ -6,6 +6,8 @@ Homebrew tap for [Metn](https://metn.app), a Markdown editor for macOS.
 brew install hasan-li/tap/metn
 ```
 
+This also links the `metn` command, so `metn note.md` and `metn .` work from Terminal.
+
 Metn updates itself, so `brew upgrade` leaves it alone. The Metn release workflow bumps the cask after each release. To bump it by hand:
 
 ```sh
