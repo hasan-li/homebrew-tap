@@ -3,11 +3,8 @@
 Homebrew tap for [Metn](https://metn.app), a Markdown editor for macOS.
 
 ```sh
-brew trust --cask hasan-li/tap/metn
 brew install hasan-li/tap/metn
 ```
-
-Homebrew 7 and later refuse casks from other taps until you trust them.
 
 Metn updates itself, so `brew upgrade` leaves it alone. The Metn release workflow bumps the cask after each release. To bump it by hand:
 
