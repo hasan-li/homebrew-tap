@@ -1,6 +1,6 @@
 cask "metn" do
-  version "1.4.1"
-  sha256 "d2e350a090737165f1ae775bb64dfd5c9a8007377af06f469b7bd7d41c1e7bf7"
+  version "1.4.2"
+  sha256 "572862567c5961da095e1b7a8dbf52cf86446f9954d96abb1746530a1e4af25e"
 
   url "https://github.com/hasan-li/metn-releases/releases/download/v#{version}/Metn-#{version}.dmg",
       verified: "github.com/hasan-li/metn-releases/"
